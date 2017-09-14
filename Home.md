@@ -33,5 +33,3 @@ AllTracking 是一個追蹤萬物的系統，預計會有《網頁版》與《�
 如果沒有人使用，就必須要重新進行簡易發行版的功能調整，直到有足夠的人使用才會進入此一階段！
 
 
-![](https://mdbookspace.com/view/ai/GoogleGraph2D.jpg)
-
