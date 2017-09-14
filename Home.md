@@ -12,6 +12,9 @@ AllTracking 是一個追蹤萬物的系統，預計會有《網頁版》與《�
 [使用者]:user.md
 [帳戶系統]:userSystem.md
 [使用者資訊]:userInfo.md
+[物品資訊]:objectInfo.md
+[過濾條件]:objectFilter.md
+[物品地圖]:objectMap.md
 
 ## 使用者資訊
 
@@ -28,6 +31,8 @@ AllTracking 是一個追蹤萬物的系統，預計會有《網頁版》與《�
 * 位置： 
 * 特性描述： 
 * 擁有者： 
+* 價格：
+* 擁有者：
 
 ## 物品類別資訊
 
