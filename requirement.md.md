@@ -1,3 +1,17 @@
+## 使用個案
+
+1. 註冊 : register(user, password)
+   * UI.register('userA', '1234567') => success
+   * UI.register('userA', '0000000') => fail (使用者已存在)
+2. 登入
+   * UI.login('userA', '0000') => fail
+   * UI.login('userA', '1234567') => success
+3. 新增物品
+   * 
+4. 查詢物品
+5. 刪除物品
+
+
 ## 使用方法
 
 1. 使用者註冊： [使用者] 註冊， 註冊成功之後可設定 [使用者資訊] 。
