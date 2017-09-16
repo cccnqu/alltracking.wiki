@@ -1,4 +1,5 @@
 * [專案：萬物追蹤系統](Home)
+    * [技術調查](skill.md)
 * [1. 流程雛形](flowPrototype.md)
     * [需求分析](requirement.md)
     * [使用個案](useCase.md)
