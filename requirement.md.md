@@ -1,16 +1,20 @@
 ## 使用個案
 
 1. 註冊 : register(user, password)
-   * UI.register('userA', '1234567') => success
-   * UI.register('userA', '0000000') => fail (使用者已存在)
+   * userManager.register('userA', '1234567') => success
+   * userManager.register('userA', '0000000') => fail (使用者已存在)
 2. 登入
-   * UI.login('userA', '0000') => fail
-   * UI.login('userA', '1234567') => success
+   * userManager.login('userA', '0000') => fail
+   * userManager.login('userA', '1234567') => success
 3. 新增物品
-   * 
+   * var obj = objManager.create('userA')
+   * UI.fillInfo(obj) => objManager.save(obj)
 4. 查詢物品
+   * var objList = objManager.query(filer, location)
+   * UI.listView(objList)
+   * UI.mapView(objList)
 5. 刪除物品
-
+   * UI.delete(obj.id) => objManager.delete((obj.id)
 
 ## 使用方法
 
