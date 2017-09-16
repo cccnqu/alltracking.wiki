@@ -63,6 +63,16 @@
 * isDynamic: 動態或靜態
 * type: 人，商品，建築，植物，動物，自然景觀，....
 
-## 帳戶系統 (userManager)
+## 使用者管理系統 (userManager)
 
 * userTable : 使用者表格
+
+## 物品管理系統 (objectManager)
+
+* objTable : 物品表格
+
+## 萬物追蹤系統 (objectManager)
+
+* userTable + objTable + join(user, obj)
+
+
