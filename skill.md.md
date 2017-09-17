@@ -4,12 +4,14 @@
 
 * [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript/?hl=zh-tw)
   * https://developers.google.com/maps/documentation/javascript/examples/
+  * [取得金鑰/驗證](https://developers.google.com/maps/documentation/javascript/get-api-key)
   * [搜尋框](https://developers.google.com/maps/documentation/javascript/examples/places-searchbox)
   * [路徑導引](https://developers.google.com/maps/documentation/javascript/examples/directions-simple)
   * [路徑導引 - 有文字指示](https://developers.google.com/maps/documentation/javascript/examples/directions-panel)
   * [路徑導引 - 複雜版](https://developers.google.com/maps/documentation/javascript/examples/directions-complex)
   * [路徑導引 - 汽車、腳踏車、走路](https://developers.google.com/maps/documentation/javascript/examples/directions-travel-modes)
-  * [取得金鑰/驗證](https://developers.google.com/maps/documentation/javascript/get-api-key)
+  * [在地圖上做各種繪製標示](https://developers.google.com/maps/documentation/javascript/examples/drawing-tools)
+  * [街景](https://developers.google.com/maps/documentation/javascript/examples/streetview-embed)
   * [標記群集技術 (Marker-Clustering)](https://developers.google.com/maps/documentation/javascript/marker-clustering)
   * [追蹤定位技術](https://developers.google.com/maps/documentation/javascript/geolocation)
   * [範例專案:展示 Marker-Cluster 技術](https://github.com/googlemaps/js-marker-clusterer)
