@@ -8,6 +8,7 @@
   * [標記群集技術 (Marker-Clustering)](https://developers.google.com/maps/documentation/javascript/marker-clustering)
   * [追蹤定位技術](https://developers.google.com/maps/documentation/javascript/geolocation)
   * [範例專案:展示 Marker-Cluster 技術](https://github.com/googlemaps/js-marker-clusterer)
+  * [DOM 事件偵測](https://developers.google.com/maps/documentation/javascript/examples/event-domListener)
   * [按下事件 click 處理](https://developers.google.com/maps/documentation/javascript/examples/event-simple)
   * [提示訊息 event-closure](https://developers.google.com/maps/documentation/javascript/examples/event-closure)
   * [放置標記 placeMarkerAndPanTo](https://developers.google.com/maps/documentation/javascript/examples/event-arguments)
