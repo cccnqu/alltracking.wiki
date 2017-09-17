@@ -8,8 +8,10 @@
   * [標記群集技術 (Marker-Clustering)](https://developers.google.com/maps/documentation/javascript/marker-clustering)
   * [追蹤定位技術](https://developers.google.com/maps/documentation/javascript/geolocation)
   * [範例專案:展示 Marker-Cluster 技術](https://github.com/googlemaps/js-marker-clusterer)
+  * [按下事件 click 處理](https://developers.google.com/maps/documentation/javascript/examples/event-simple)
   * [標記的新增與移除](https://developers.google.com/maps/documentation/javascript/markers#add)
   * [自訂標記](https://developers.google.com/maps/documentation/javascript/custom-markers)
   * [資訊視窗](https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple)
+  * [語言國別本地化](https://developers.google.com/maps/documentation/javascript/examples/map-language)
 
 * [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/?hl=zh-tw)
