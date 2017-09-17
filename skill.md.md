@@ -3,9 +3,13 @@
 * [Google Maps API](https://developers.google.com/maps/?hl=zh-tw)
 
 * [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript/?hl=zh-tw)
+  * https://developers.google.com/maps/documentation/javascript/examples/
   * [取得金鑰/驗證](https://developers.google.com/maps/documentation/javascript/get-api-key)
   * [標記群集技術 (Marker-Clustering)](https://developers.google.com/maps/documentation/javascript/marker-clustering)
   * [追蹤定位技術](https://developers.google.com/maps/documentation/javascript/geolocation)
-  * [專案展示範例](https://github.com/googlemaps/js-marker-clusterer)
+  * [範例專案:展示 Marker-Cluster 技術](https://github.com/googlemaps/js-marker-clusterer)
+  * [標記的新增與移除](https://developers.google.com/maps/documentation/javascript/markers#add)
+  * [自訂標記](https://developers.google.com/maps/documentation/javascript/custom-markers)
+  * [資訊視窗](https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple)
 
 * [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/?hl=zh-tw)
