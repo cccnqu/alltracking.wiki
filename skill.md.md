@@ -11,6 +11,7 @@
   * [按下事件 click 處理](https://developers.google.com/maps/documentation/javascript/examples/event-simple)
   * [提示訊息 event-closure](https://developers.google.com/maps/documentation/javascript/examples/event-closure)
   * [放置標記 placeMarkerAndPanTo](https://developers.google.com/maps/documentation/javascript/examples/event-arguments)
+  * [顯示縮放層級 zoomLevel 於某位置](https://developers.google.com/maps/documentation/javascript/examples/event-properties)
   * [標記的新增與移除](https://developers.google.com/maps/documentation/javascript/markers#add)
   * [自訂標記](https://developers.google.com/maps/documentation/javascript/custom-markers)
   * [資訊視窗](https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple)
