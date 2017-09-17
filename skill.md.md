@@ -6,6 +6,9 @@
   * https://developers.google.com/maps/documentation/javascript/examples/
   * [搜尋框](https://developers.google.com/maps/documentation/javascript/examples/places-searchbox)
   * [路徑導引](https://developers.google.com/maps/documentation/javascript/examples/directions-simple)
+  * [路徑導引 - 有文字指示](https://developers.google.com/maps/documentation/javascript/examples/directions-panel)
+  * [路徑導引 - 複雜版](https://developers.google.com/maps/documentation/javascript/examples/directions-complex)
+  * [路徑導引 - 汽車、腳踏車、走路](https://developers.google.com/maps/documentation/javascript/examples/directions-travel-modes)
   * [取得金鑰/驗證](https://developers.google.com/maps/documentation/javascript/get-api-key)
   * [標記群集技術 (Marker-Clustering)](https://developers.google.com/maps/documentation/javascript/marker-clustering)
   * [追蹤定位技術](https://developers.google.com/maps/documentation/javascript/geolocation)
