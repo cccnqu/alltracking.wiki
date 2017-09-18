@@ -50,10 +50,10 @@
   * delete(obj.id)
   * get(obj.id)
 * 物件儲存體 (ODB)
-  * obj = ODB.create()
-  * ODB.save(table, obj)
-  * obj = ODB.read(table, key)
-  * ODB.select(table, filter)
+  * obj = ODB.create(table)
+  * ODB.save(obj)
+  * obj = ODB.read(id)
+  * ODB.select(filter)
 
 ## 後端
 
