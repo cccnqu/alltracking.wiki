@@ -40,6 +40,7 @@
 * https://github.com/mapbox/node-sqlite3
 * redis : 
   * [資料庫的好夥伴：Redis](http://blog.techbridge.cc/2016/06/18/redis-introduction/)
+  * [Redis 教程](http://www.runoob.com/redis/redis-transactions.html)
   * http://openmymind.net/2011/11/8/Redis-Zero-To-Master-In-30-Minutes-Part-1/
   * http://tylerstroud.com/2014/11/18/storing-and-querying-objects-in-redis/
 
