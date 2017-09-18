@@ -7,7 +7,9 @@
 * https://github.com/tmc/grpc-websocket-proxy
 
 ## GraphQL (不採用)
-*  [Day 18：GraphQL 入門 Part I - 從 REST 到 GraphQL](http://ithelp.ithome.com.tw/articles/10188294)
+
+* https://github.com/chentsulin/awesome-graphql#lib-js
+* [Day 18：GraphQL 入門 Part I - 從 REST 到 GraphQL](http://ithelp.ithome.com.tw/articles/10188294)
 
 ## TDD
 
