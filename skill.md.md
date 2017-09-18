@@ -6,6 +6,21 @@
 * https://github.com/mapbox/node-sqlite3
 * https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/Sqlite.jsm
 
+希望能提供統一的 CURD 介面，然後後端可以選擇連 Redis, MongoDB, PostgreSQL, ....，當我們更換資料庫系統時，程式不需要做任何修改，只要連接的伺服器換掉就好了。
+
+後端部分我們目前打算先搭配 mongodb ，之後再用 lokijs 加速 。
+
+類似候選者：
+
+* https://github.com/share/sharedb
+* https://github.com/mapbox/node-sqlite3
+* redis : 
+  * [資料庫的好夥伴：Redis](http://blog.techbridge.cc/2016/06/18/redis-introduction/)
+  * [Redis 教程](http://www.runoob.com/redis/redis-transactions.html)
+  * http://openmymind.net/2011/11/8/Redis-Zero-To-Master-In-30-Minutes-Part-1/
+  * http://tylerstroud.com/2014/11/18/storing-and-querying-objects-in-redis/
+
+
 ## gRPC (不採用)
 
 * https://grpc.io/docs/quickstart/node.html
@@ -59,22 +74,4 @@
   * [語言國別本地化](https://developers.google.com/maps/documentation/javascript/examples/map-language)
 
 * [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/?hl=zh-tw)
-
-## 資料庫前端
-
-希望能提供統一的 CURD 介面，然後後端可以選擇連 Redis, MongoDB, PostgreSQL, ....，當我們更換資料庫系統時，程式不需要做任何修改，只要連接的伺服器換掉就好了。
-
-目前我們決定自己打造 ODB 這個前端模組，達成上述資料一致存取功能 (每個物件都會設定一個 UUID)。
-
-後端部分我們目前打算先搭配 mongodb ，之後再用 redis 加速 。
-
-類似候選者：
-
-* https://github.com/share/sharedb
-* https://github.com/mapbox/node-sqlite3
-* redis : 
-  * [資料庫的好夥伴：Redis](http://blog.techbridge.cc/2016/06/18/redis-introduction/)
-  * [Redis 教程](http://www.runoob.com/redis/redis-transactions.html)
-  * http://openmymind.net/2011/11/8/Redis-Zero-To-Master-In-30-Minutes-Part-1/
-  * http://tylerstroud.com/2014/11/18/storing-and-querying-objects-in-redis/
 
