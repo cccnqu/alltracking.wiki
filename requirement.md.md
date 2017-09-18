@@ -22,6 +22,38 @@
 [過濾條件]:objectFilter.md
 [物品地圖]:objectMap.md
 
+## 類別清單
+
+* 使用者介面 UI ：
+  * 物件地圖 map： show, selectObject, 
+  * 物件表格 table ： show, selectObject, 
+  * 登入畫面 login ： show, input, submit
+  * 物件編輯 object : show, create, edit, save, delete, abort  (新增, 修改, 刪除, 放棄)
+  * 過濾條件 filter : show, edit, save, abort (編輯修改)
+  * 使用者資訊 user : show, edit, save, abort (編輯修改)
+* 使用者管理員 userManager : 
+  * userList
+  * signup(userInfo)
+  * login(user, password)
+  * logout(user)
+  * save(userInfo)
+  * get(user.id)
+* 物件管理員 objectManager : 
+  * objList
+  * obj = create()
+  * save(obj)
+  * delete(obj.id)
+  * get(obj.id)
+* 伺服器 Server ：
+  * database
+  * select(userFilter)
+  * select(objFilter)
+  * user : CURD
+  * obj : CURD
+* 伺服器 Database ：
+  * userTable : 1. userList = select(userFilter) 2. CURD
+  * objTable : 1. objList = select(objFilter) 2. CURD
+
 ## 使用者資訊 (UserInfo)
 
 * 檢視模式：使用者勾選物品類別後選擇 1. 顯示所有物品 2. 只顯示追蹤物品 。
