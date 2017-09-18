@@ -4,6 +4,9 @@
 
 本專案預計使用 (mocha and supertest) + chai BDD
 
+* https://mochajs.org/
+* http://chaijs.com/
+* https://github.com/visionmedia/supertest
 * [喝杯 Mocha 輕鬆打造 Node.js 的 TDD 生產線 (一群人協作就是要測試一下)](https://blog.ivanwei.co/2016/07/25/2016-07-25-getting-started-with-expressjs/)
 
 
