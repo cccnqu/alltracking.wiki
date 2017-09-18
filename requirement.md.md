@@ -13,6 +13,8 @@
     * 清單版： 
     * 地圖版：
     * 檢視中， 使用者可點選物品， 補充或修補該 [物品資訊] (確認或修正物品『位置，種類與屬性』） 。
+5. 新增物品： 新增前先用 4 檢查物品是否存在，確認物品不存在後
+    * 按下新增物品按鈕，進入物品編輯畫面，編輯完後按下存檔，物品資訊會透過伺服器存入資料庫。
 
 [使用者]:user.md
 [物品]:object.md
@@ -26,13 +28,13 @@
 
 * oTracker : UI, userManager, objManager, server, database
 * 使用者介面 UI ：
-  * 物件地圖 map： show, selectObject, 
-  * 物件表格 table ： show, selectObject, 
+  * 物件地圖 map： show, 事件： on(move, xy), on(scale, level), on(choose, obj)
+  * 物件表格 table ： show, on(choose, obj)
   * 登入畫面 login ： show, input, submit
   * 物件編輯 object : show, create, edit, save, delete, abort  (新增, 修改, 刪除, 放棄)
   * 過濾條件 filter : show, edit, save, abort (編輯修改)
   * 使用者資訊 user : show, edit, save, abort (編輯修改)
-* 地圖系統 Map  : 
+* 定位系統 GPS : 
   * GPS.start(), GPS.stop(), GPS.getCurrentLocation()
 * 使用者管理員 UserManager : 
   * userList
