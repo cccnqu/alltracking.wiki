@@ -55,6 +55,8 @@
   * obj = ODB.read(id)
   * ODB.select(filter)
 
+注意：《原型版》使用純前端架構，不連 server 與資料庫。
+
 ## 後端
 
 * 伺服器 Server ：
