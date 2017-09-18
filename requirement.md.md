@@ -49,6 +49,14 @@
   * save(obj)
   * delete(obj.id)
   * get(obj.id)
+* 物件儲存體 (ODB)
+  * obj = ODB.create()
+  * ODB.save(table, obj)
+  * obj = ODB.read(table, key)
+  * ODB.select(table, filter)
+
+## 後端
+
 * 伺服器 Server ：
   * database
   * select(userFilter)
