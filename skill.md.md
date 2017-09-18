@@ -1,11 +1,13 @@
 # 技術調查
 
-## gRPC
+## gRPC (不採用)
 
 * https://grpc.io/docs/quickstart/node.html
 * https://www.facebook.com/fred.chien.9/posts/1843747805638552
 * https://github.com/tmc/grpc-websocket-proxy
 
+## GraphQL (不採用)
+*  [Day 18：GraphQL 入門 Part I - 從 REST 到 GraphQL](http://ithelp.ithome.com.tw/articles/10188294)
 
 ## TDD
 
