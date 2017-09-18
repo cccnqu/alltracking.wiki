@@ -3,7 +3,9 @@
 ## gRPC
 
 * https://grpc.io/docs/quickstart/node.html
-* ttps://www.facebook.com/fred.chien.9/posts/1843747805638552
+* https://www.facebook.com/fred.chien.9/posts/1843747805638552
+* https://github.com/tmc/grpc-websocket-proxy
+
 
 ## TDD
 
