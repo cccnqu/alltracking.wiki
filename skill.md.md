@@ -29,3 +29,16 @@
   * [語言國別本地化](https://developers.google.com/maps/documentation/javascript/examples/map-language)
 
 * [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/?hl=zh-tw)
+
+## 資料庫前端
+
+希望能提供統一的 CURD 介面，然後後端可以選擇連 Redis, MongoDB, PostgreSQL, ....，當我們更換資料庫系統時，程式不需要做任何修改，只要連接的伺服器換掉就好了。
+
+候選者：
+
+* https://github.com/share/sharedb
+* https://github.com/mapbox/node-sqlite3
+* redis : 
+  * http://openmymind.net/2011/11/8/Redis-Zero-To-Master-In-30-Minutes-Part-1/
+  * http://tylerstroud.com/2014/11/18/storing-and-querying-objects-in-redis/
+
