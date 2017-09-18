@@ -7,6 +7,7 @@
 * https://mochajs.org/
 * http://chaijs.com/
 * https://github.com/visionmedia/supertest
+   * 競爭對手 : [Automating Google Chrome with Node.js](https://tutorialzine.com/2017/08/automating-google-chrome-with-node-js)
 * [喝杯 Mocha 輕鬆打造 Node.js 的 TDD 生產線 (一群人協作就是要測試一下)](https://blog.ivanwei.co/2016/07/25/2016-07-25-getting-started-with-expressjs/)
 
 
