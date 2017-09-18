@@ -3,6 +3,7 @@
 ## Database
 
 * http://lokijs.org/ -- 很像 MongoDB 風格的記憶體資料庫
+* https://github.com/kripken/sql.js -- sql 風格的記憶體資料庫。
 * https://github.com/mapbox/node-sqlite3
 * https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/Sqlite.jsm
 
