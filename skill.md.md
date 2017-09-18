@@ -1,5 +1,10 @@
 # 技術調查
 
+## gRPC
+
+* https://grpc.io/docs/quickstart/node.html
+* ttps://www.facebook.com/fred.chien.9/posts/1843747805638552
+
 ## TDD
 
 本專案預計使用 (mocha and supertest) + chai BDD
