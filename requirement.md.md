@@ -32,14 +32,16 @@
   * 物件編輯 object : show, create, edit, save, delete, abort  (新增, 修改, 刪除, 放棄)
   * 過濾條件 filter : show, edit, save, abort (編輯修改)
   * 使用者資訊 user : show, edit, save, abort (編輯修改)
-* 使用者管理員 userManager : 
+* 地圖系統 Map  : 
+  * GPS.start(), GPS.stop(), GPS.getCurrentLocation()
+* 使用者管理員 UserManager : 
   * userList
   * signup(userInfo)
   * login(user, password)
   * logout(user)
   * save(userInfo)
   * get(user.id)
-* 物件管理員 objManager : 
+* 物件管理員 ObjManager : 
   * objList
   * obj = create()
   * save(obj)
