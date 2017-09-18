@@ -46,7 +46,9 @@
 
 希望能提供統一的 CURD 介面，然後後端可以選擇連 Redis, MongoDB, PostgreSQL, ....，當我們更換資料庫系統時，程式不需要做任何修改，只要連接的伺服器換掉就好了。
 
-候選者：
+目前我們決定自己打造 ODB 這個前端模組，達成上述資料一致存取功能。
+
+類似候選者：
 
 * https://github.com/share/sharedb
 * https://github.com/mapbox/node-sqlite3
