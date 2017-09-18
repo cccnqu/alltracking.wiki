@@ -1,5 +1,11 @@
 # 技術調查
 
+## Database
+
+* http://lokijs.org/ -- 很像 MongoDB 風格的記憶體資料庫
+* https://github.com/mapbox/node-sqlite3
+* https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/Sqlite.jsm
+
 ## gRPC (不採用)
 
 * https://grpc.io/docs/quickstart/node.html
