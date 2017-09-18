@@ -24,6 +24,7 @@
 
 ## 類別清單
 
+* oTracker : UI, userManager, objManager, server, database
 * 使用者介面 UI ：
   * 物件地圖 map： show, selectObject, 
   * 物件表格 table ： show, selectObject, 
@@ -38,7 +39,7 @@
   * logout(user)
   * save(userInfo)
   * get(user.id)
-* 物件管理員 objectManager : 
+* 物件管理員 objManager : 
   * objList
   * obj = create()
   * save(obj)
@@ -50,7 +51,7 @@
   * select(objFilter)
   * user : CURD
   * obj : CURD
-* 伺服器 Database ：
+* 資料庫 Database ：
   * userTable : 1. userList = select(userFilter) 2. CURD
   * objTable : 1. objList = select(objFilter) 2. CURD
 
