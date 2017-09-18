@@ -6,6 +6,7 @@
 * https://github.com/kripken/sql.js -- sql 風格的記憶體資料庫。
 * https://github.com/mapbox/node-sqlite3
 * https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/Sqlite.jsm
+* http://sqlfiddle.com/
 
 希望能提供統一的 CURD 介面，然後後端可以選擇連 Redis, MongoDB, PostgreSQL, ....，當我們更換資料庫系統時，程式不需要做任何修改，只要連接的伺服器換掉就好了。
 
