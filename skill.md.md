@@ -48,6 +48,8 @@
 
 目前我們決定自己打造 ODB 這個前端模組，達成上述資料一致存取功能 (每個物件都會設定一個 UUID)。
 
+後端部分我們目前打算先搭配 radis 。
+
 類似候選者：
 
 * https://github.com/share/sharedb
