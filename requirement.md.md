@@ -50,10 +50,12 @@
   * delete(obj.id)
   * get(obj.id)
 * 物件儲存體 (ODB)
-  * obj = ODB.create(table)
-  * ODB.save(obj)
-  * obj = ODB.read(id)
-  * ODB.select(filter)
+  * odb = ODB.open(dbName)
+  * obj = odb.create(table)
+  * odb.save(obj)
+  * obj = odb.read(id)
+  * odb.select(filter)
+  * odb.close()
 
 注意：《原型版》使用純前端架構，不連 server 與資料庫。
 
